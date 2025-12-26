@@ -1,0 +1,12 @@
+
+<suite name="HRMS">
+	<test name="loginHRMS Test">
+		<parameter name="browser" value="chrome" />
+		<listeners>
+			<listener class-name="Utils.TestListener" />
+		</listeners>
+		<classes>
+			<class name="TestCases.LoginTest" />
+		</classes>
+	</test>
+</suite>
